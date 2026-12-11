@@ -1,0 +1,9 @@
+contrast,n_shared,improved,worsened,diff,p_mcnemar,p_holm
+Exp 3 vs Exp 1 (Vision -> V+A+T),100,28,9,0.19,0.0026,0.0208
+Exp 3 vs Exp 2 (V+A -> V+A+T),100,4,12,-0.08,0.0768,0.4608
+Exp 4 vs Exp 3 (V+A+T -> +Physio),100,12,3,0.09,0.0352,0.2464
+Exp 4 vs Exp 2 (V+A -> +Physio),100,9,8,0.01,1.0,1.0
+Exp 5 vs Exp 3 (CoT),100,13,16,-0.03,0.7111,1.0
+Exp 6 vs Exp 3 (KnowInj),100,16,21,-0.05,0.5114,1.0
+Exp 7 vs Exp 3 (Few-Shot),100,7,7,0.0,1.0,1.0
+Exp 9 vs Exp 3 (Agentic),100,11,16,-0.05,0.4421,1.0

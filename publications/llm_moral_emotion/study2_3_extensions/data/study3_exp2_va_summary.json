@@ -1,0 +1,29 @@
+{
+  "rltd": {
+    "n_total": 108,
+    "n_parsed": 98,
+    "acc_parsed": 0.6122,
+    "acc_full": 0.5556,
+    "macro_f1": 0.5347,
+    "kappa": 0.2117,
+    "sec": 200.5
+  },
+  "chsimsv2": {
+    "n_total": 228,
+    "n_parsed": 228,
+    "acc": 0.7544,
+    "macro_f1": 0.7541,
+    "kappa": 0.5165,
+    "pearson_r": 0.5872,
+    "sec": 411.8
+  },
+  "mu3d": {
+    "n_total": 320,
+    "n_parsed": 320,
+    "ver_acc": 0.5125,
+    "ver_f1": 0.4726,
+    "ver_kappa": 0.025,
+    "val_acc": 0.9906,
+    "sec": 648.9
+  }
+}

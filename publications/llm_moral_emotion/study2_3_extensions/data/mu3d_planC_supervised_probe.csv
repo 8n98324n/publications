@@ -1,0 +1,5 @@
+model,n,acc,spk_ci_lo,spk_ci_hi,auc,p_binom
+C1a_AcousticLing_Raw,320,0.5563,0.5153,0.5969,0.5688,0.02511
+C1b_AcousticLing_WithinSpkZ,320,0.5875,0.534,0.6413,0.5962,0.00103
+C2_Qwen25_Multimodal_Emb,320,0.575,0.5325,0.6156,0.6538,0.00425
+C3_Fused_QwenEmb_Plus_WithinSpkZ,320,0.5813,0.5382,0.6223,0.6533,0.00214

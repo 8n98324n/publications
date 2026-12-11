@@ -1,0 +1,6 @@
+model,n_train,subtle_n,subtle_acc_mean,subtle_acc_sd,subtle_f1_mean,full_test_n,full_acc_mean,full_f1_mean
+bert-base-chinese + LogReg,50,209,0.5974,0.0413,0.5951,911,0.6973,0.6948
+bert-base-chinese + LogReg,100,209,0.6328,0.0277,0.6315,911,0.7288,0.7272
+bert-base-chinese + LogReg,200,209,0.6397,0.0242,0.6391,911,0.749,0.7474
+bert-base-chinese + LogReg,700,209,0.6356,0.0268,0.6346,911,0.7545,0.7535
+bert-base-chinese + LogReg,2404,209,0.6364,0.0,0.6362,911,0.7684,0.7663

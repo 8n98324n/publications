@@ -1,0 +1,4 @@
+dataset,n_total,n_parsed,acc,macro_f1,kappa,extra
+RLTD,108,98,0.6122,0.5347,0.2117,acc_full=0.5556
+MU3D_Veracity,320,320,0.5125,0.4726,0.025,val_acc=0.9906
+CH-SIMS-v2,228,228,0.7544,0.7541,0.5165,pearson_r=0.5872
